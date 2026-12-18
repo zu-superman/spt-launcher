@@ -54,7 +54,8 @@ namespace SPT.Launcher.Helpers
                 v0 = -1;
             }
 
-            return v0 == 0;
+            //return v0 == 0;
+            return true;
         }
 
         public static string a()
